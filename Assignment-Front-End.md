@@ -72,7 +72,7 @@ You have the imdbID for all the shows in the json already . On hitting the api y
 You can generate a API key from the following url ->
 http://www.omdbapi.com/apikey.aspx
 
-and select **FREE (1,000 daily limit)**
+and select **FREE (1,000 daily limit)** option to generate an API for this project.
 
 The trailer can be shown using a iframe  
 Eg. usage :   
