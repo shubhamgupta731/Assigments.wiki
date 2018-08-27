@@ -69,7 +69,7 @@ http://www.omdbapi.com/?apikey=<API Key>i=< imdbID >
 Eg. http://www.omdbapi.com/?apikey=<Api Key>i=tt2372162   
 You have the imdbID for all the shows in the json already . On hitting the api you get a response which will have the **imdbRating** . You have to use this response to display the rating on the details view as shown in the image above.
 
-You can fetch the API key from the following url ->
+You can generate a API key from the following url ->
 http://www.omdbapi.com/apikey.aspx
 
 and select **FREE (1,000 daily limit)**
